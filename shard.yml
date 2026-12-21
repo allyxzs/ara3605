@@ -1,0 +1,10 @@
+name: ara3605
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Topographic Maps Route Planner — plans a route over topo sheets from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3605, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3605:
+    main: src/main.cr
