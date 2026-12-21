@@ -1,0 +1,33 @@
+{
+ "n": 3605,
+ "name": "Topographic Maps Route Planner",
+ "function": "plans a route over topo sheets from your own distance and pace: moving time, stops and overall pace (no external map or navigation)",
+ "palette": "#84cc16",
+ "layout": "ledger",
+ "port": 36050,
+ "defaults": [
+  18.0,
+  3.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  5.64,
+  5.14,
+  0.5,
+  18.81
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Moving speed (km/h)",
+  "Stops",
+  "Minutes per stop"
+ ],
+ "outputs": [
+  "Total time (hours)",
+  "Moving time (hours)",
+  "Stop time (hours)",
+  "Overall pace (min/km)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 84 #84cc1634 40 86 40 106 84 M26 84 #84cc1642 54 78 54 94 84 M40 84 #84cc1650 66 70 66 80 84\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"78\" r=\"5\" fill=\"#84cc16\"/></svg>"
+}
